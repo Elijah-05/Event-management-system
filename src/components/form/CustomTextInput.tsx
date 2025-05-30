@@ -107,7 +107,7 @@ export function CustomTextInput({
           )}
         </div>
       </label>
-      {error && <p className="indent-1 text-xs text-red-500">{error}</p>}
+      {error && <p className="mt-1 indent-1 text-xs text-red-500">{error}</p>}
     </div>
   );
 }

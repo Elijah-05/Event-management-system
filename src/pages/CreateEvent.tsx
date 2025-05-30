@@ -26,7 +26,9 @@ export default function CreateEvent() {
   return (
     <div className="h-full p-4">
       <div className="h-full max-w-[1150px] mx-auto">
-        <h1 className="text-2xl font-bold mb-4">Create New Event</h1>
+        <h1 className="text-2xl font-bold mb-4 max-sm:text-center">
+          Create New Event
+        </h1>
         <div className="mt-6">
           <Formik
             initialValues={{
@@ -140,7 +142,7 @@ export default function CreateEvent() {
                   </div>
 
                   {/* Description */}
-                  <div className="space-y-1">
+                  <div className="">
                     <label htmlFor="description" className="text-sm">
                       Event Description
                     </label>
@@ -165,7 +167,7 @@ export default function CreateEvent() {
                   </div>
 
                   {/* Date Picker */}
-                  <div className="space-y-1">
+                  <div className="">
                     <label htmlFor="date" className="text-sm">
                       Event Date
                     </label>
@@ -183,7 +185,7 @@ export default function CreateEvent() {
                       error={ERROR.date}
                     />
                     {ERROR.date && (
-                      <p className="text-xs text-red-500">{ERROR.date}</p>
+                      <p className="mt-1 text-xs text-red-500">{ERROR.date}</p>
                     )}
                   </div>
 
@@ -216,7 +218,7 @@ export default function CreateEvent() {
                   </div>
 
                   {/* Buttons */}
-                  <div className="flex gap-2">
+                  <div className="max-sm:mt-2 flex max-sm:items-center max-sm:justify-center gap-2">
                     <Link
                       to="/"
                       type="button"

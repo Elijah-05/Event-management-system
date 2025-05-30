@@ -3,6 +3,7 @@ import Dashboard from "./pages/Dashboard";
 import EventDetail from "./pages/EventDetail";
 import CreateEvent from "./pages/CreateEvent";
 import Layout from "./Layout";
+import NotFound from "./NotFound";
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
         <Route path="/event/:id" element={<EventDetail />} />
         <Route path="/create" element={<CreateEvent />} />
       </Route>
+      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 }
